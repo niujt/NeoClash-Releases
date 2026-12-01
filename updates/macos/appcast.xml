@@ -4,14 +4,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>NeoClash macOS</title>
     <item>
-      <title>NeoClash 1.2.78</title>
-      <sparkle:version>111</sparkle:version>
-      <sparkle:shortVersionString>1.2.78</sparkle:shortVersionString>
+      <title>NeoClash 1.2.79</title>
+      <sparkle:version>112</sparkle:version>
+      <sparkle:shortVersionString>1.2.79</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/niujt/NeoClash-Releases/releases/download/macos-v1.2.78/NeoClash-1.2.78.dmg" length="26403282" type="application/octet-stream" sparkle:edSignature="AtRUWVDaO9tn32V9VW5tNCK29lm2TsZemeRhjr85y2P9x3ijF37NhH0zlI0tkFxcs0l/AjWB811k9uwwwEpdDg=="></enclosure>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <enclosure url="https://github.com/niujt/NeoClash-Releases/releases/download/macos-v1.2.79/NeoClash-1.2.79.dmg" length="26420723" type="application/octet-stream" sparkle:edSignature="MzieP/LKrXcMce79eLe8b5wpD8S7l4gXhWcvG/cQaiRbBDqVVKMCb0Nw5zXHh1Qa3IP3Vi//TQoj+5DG6QvvCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: l2joh7xHtyJ5RE9EAoKFuA7eGLRM5pqEsf+XnbQYNaMEUKjLy9aA66tO9O1/n1LLa6he8G803jzvUiN8m0BcBg==
-length: 983
+edSignature: 0jeaoVm8+qoTGG+1cTZDJUFEHkcV+tQdy7+AXMjUmfzFq3iJtS22ladmOOtIpfV2jNHfZ/J3gDkoBQ9kst1NAg==
+length: 1056
 -->

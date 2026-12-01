@@ -17,21 +17,21 @@
 
 保留可选 TUN 与企业 VPN 会话隔离。Windows EXE / Setup 未做 Authenticode 签名。TUN 和企业引擎的既有管理员授权要求不变；真实企业登录与业务访问仍需在目标电脑确认。
 
-## macOS 1.2.78 · build 111 · Apple Silicon
+## macOS 1.2.79 · build 112 · Apple Silicon
 
 需要 macOS 14 或更新版本，目前正式版支持系统代理，TUN 暂不支持。
 
-[下载 NeoClash-1.2.78.dmg](https://github.com/niujt/NeoClash-Releases/releases/download/macos-v1.2.78/NeoClash-1.2.78.dmg)
+[下载 NeoClash-1.2.79.dmg](https://github.com/niujt/NeoClash-Releases/releases/download/macos-v1.2.79/NeoClash-1.2.79.dmg)
 
-先正常退出旧版 NeoClash，打开 DMG，将 NeoClash.app 拖到「应用程序」并选择替换。已安装同版本的旧包时也需要覆盖一次。内置 Sparkle 的版本可以从「NeoClash → 检查更新…」下载并安装后续签名更新。应用确认系统代理已恢复后才准备安装，完成后会重启。
+先正常退出旧版 NeoClash，打开 DMG，将 NeoClash.app 拖到「应用程序」并选择替换。已安装内置 Sparkle 的 1.2.78 时，可以从「NeoClash → 检查更新…」下载并安装 1.2.79。应用确认系统代理已恢复后才准备安装，完成后会重启。
 
-1.2.78 修复启动闪退。支持五种界面语言和首次启动地区选择，新增每日代理流量提醒与「检查并恢复」，并区分 ChatGPT 检测超时和 TLS 握手失败。安装包使用 Apple Development 开发签名，未完成 Developer ID 签名与 Apple 公证。
+1.2.79 修复筛选后方向键和回车可能误操作隐藏节点的问题，增加删除订阅确认，并减少筛选和日志列表的重复计算。安装包使用 Apple Development 开发签名，未完成 Developer ID 签名与 Apple 公证。
 
 当前公开的 macOS 安装包适用于 Apple Silicon。
 
 ## 更新说明与校验
 
-[macOS 1.2.78 发布说明](https://github.com/niujt/NeoClash-Releases/releases/tag/macos-v1.2.78) · [macOS 对应 SHA256SUMS.txt](https://github.com/niujt/NeoClash-Releases/releases/download/macos-v1.2.78/SHA256SUMS.txt) · [所有版本](https://github.com/niujt/NeoClash-Releases/releases) · [客户端源码](https://github.com/niujt/NeoClash)
+[macOS 1.2.79 发布说明](https://github.com/niujt/NeoClash-Releases/releases/tag/macos-v1.2.79) · [macOS 对应 SHA256SUMS.txt](https://github.com/niujt/NeoClash-Releases/releases/download/macos-v1.2.79/SHA256SUMS.txt) · [所有版本](https://github.com/niujt/NeoClash-Releases/releases) · [客户端源码](https://github.com/niujt/NeoClash)
 
 [Windows 1.3.55 发布说明](https://github.com/niujt/NeoClash-Releases/releases/tag/windows-native-v1.3.55) · [Windows SHA256SUMS.txt](https://github.com/niujt/NeoClash-Releases/releases/download/windows-native-v1.3.55/SHA256SUMS.txt)
 
@@ -39,6 +39,7 @@ Windows 双架构 CI 验证了 WPF 界面、真实内核、系统代理恢复和
 
 ## 保留版本
 
+- macOS 上一版 [1.2.78（Apple Silicon）](https://github.com/niujt/NeoClash-Releases/releases/tag/macos-v1.2.78)
 - Windows 原生上一版 [1.3.54（x64 / ARM64）](https://github.com/niujt/NeoClash-Releases/releases/tag/windows-native-v1.3.54)
 - Electron [1.2.0 Windows 安装包与源码](https://github.com/niujt/NeoClash-Releases/releases/tag/windows-v1.2.0)和[完整源码归档](https://github.com/niujt/NeoClash-Releases/releases/tag/windows-electron-archive-v1.2.0)
 
